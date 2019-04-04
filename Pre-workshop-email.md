@@ -7,6 +7,10 @@ To start the workshop as quick and as smooth as possible, we’re asking you to 
 - [Node.js](https://nodejs.org/) 10.0, or newer
 - [npm](https://www.npmjs.com/) 6.0, or newer
 
+> We recommend [n](https://github.com/tj/n) or [nvm](https://github.com/creationix/nvm) to install Node.js.
+
+> Run `git --version`, `node --version` and `npm --version` to check which versions you have installed.
+
 2. Clone the workshop repository:
 ```
 git clone https://github.com/component-driven/component-driven-development.git
