@@ -2,7 +2,7 @@ Hi,
 
 To start the workshop as quick and as smooth as possible, we’re asking you to do some preparation in advance. Installing software and npm dependencies will take a lot of time on a conference wifi, so better do it at home.
 
-1. Make sure you have installed:
+1. **Make sure you have installed:**
 - [Git](https://git-scm.com/) 2.0, or newer
 - [Node.js](https://nodejs.org/) 10.0, or newer
 - [npm](https://www.npmjs.com/) 6.0, or newer
@@ -11,18 +11,18 @@ To start the workshop as quick and as smooth as possible, we’re asking you to 
 
 > Run `git --version`, `node --version` and `npm --version` to check which versions you have installed.
 
-2. Clone the workshop repository:
+2. **Clone the workshop repository:**
 ```
 git clone https://github.com/component-driven/component-driven-development.git
 ```
 
-3. Install dependencies:
+3. **Install dependencies:**
 ```
 cd component-driven-development
 npm install
 ```
 
-4. Try to run everything:
+4. **Try to run everything:**
 
 - `npm start` to work on exercises
 - `npm run app` to run the completed app
