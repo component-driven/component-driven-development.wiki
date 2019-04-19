@@ -24,9 +24,8 @@ npm install
 
 4. **Try to run everything:**
 
-- `npm start` to work on exercises
+- `npm start` to work on exercises and run the completed style guide
 - `npm run app` to run the completed app
-- `npm run styleguide` to run the completed style guide
 
 ***
 
