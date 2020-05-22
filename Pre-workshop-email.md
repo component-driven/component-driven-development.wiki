@@ -46,5 +46,5 @@ In case something isn't working, or you can't join the Zoom call, please ping `@
 
 ***
 
-*We’re looking forward to seeing you soon!*
+We’re looking forward to seeing you soon!
 
