@@ -1,6 +1,10 @@
 Hi,
 
-To start the workshop as quick and as smooth as possible, we’re asking you to do some preparation in advance. Installing software and npm dependencies will take a lot of time on a conference wifi, so better do it at home.
+To start the workshop as quick and as smooth as possible, we’re asking you to do some preparation in advance.
+
+## Before the workshop
+
+Installing software and npm dependencies will take a lot of time, so better do it before attending.
 
 1. **Make sure you have installed:**
 - [Git](https://git-scm.com/) 2.0, or newer
@@ -27,19 +31,17 @@ npm install
 - `npm start` to work on exercises and run the completed style guide
 - `npm run app` to run the completed app
 
-***
 
-To refresh your React knowledge we recommend [the official tutorial](https://reactjs.org/tutorial/tutorial.html) and [The Beginner’s Guide to React course](https://egghead.io/courses/the-beginner-s-guide-to-react) by Kent C. Dodds. To learn command line basics we recommend [Really Friendly Command Line Intro](https://hellowebbooks.com/learn-command-line/) by Tracy Osborn.
-
-***
-
-Please pull the latest changes right before the workshop, in case we do some last minute updates:
+## On the day of the workshop
+1. Please pull the latest changes right before the workshop, in case we do some last minute updates:
 
 ```
 git pull origin master
 ```
 
-***
+1. Join the workshop at <ZOOM LINK>
+1. Join Slack channel <SLACK URL>
 
+In case something isn't working, or you can't join the Zoom call, please ping `@okonet` or `@Artem Sapegin`  on Slack and we'll help you.
 *We’re looking forward to seeing you soon!*
 
