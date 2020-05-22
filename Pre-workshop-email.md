@@ -43,5 +43,8 @@ git pull origin master
 1. Join Slack channel <SLACK URL>
 
 In case something isn't working, or you can't join the Zoom call, please ping `@okonet` or `@Artem Sapegin`  on Slack and we'll help you.
+
+***
+
 *We’re looking forward to seeing you soon!*
 
